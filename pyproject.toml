@@ -1,0 +1,12 @@
+[project]
+name = "hpmodel"
+version = "0.1.0"
+description = "hp model simulation"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "pandas>=3.0.1",
+    "prody>=2.6.1",
+    "seaborn>=0.13.2",
+]
